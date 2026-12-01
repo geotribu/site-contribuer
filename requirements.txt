@@ -5,7 +5,7 @@ pre-commit>=4.7.0
 # Project requirements
 # -----------------------
 
-geotribu>=0.35.2,<1
+geotribu>=0.36.0,<1
 mkdocs-awesome-pages-plugin>=2.10.1,<2.11
 mkdocs-exclude>=1.0.2,<1.1
 mkdocs-git-committers-plugin-2>=2.5.0,<2.6
